@@ -18,9 +18,7 @@
 <p><a href="http://www.invincibletec.com" title="www.invincibletec.com">www.invincibletec.com</a></p>
 <p><a href="http://16.170.242.60:8000" title="backup website">backup website</a></p>
 
-## Make a Volunteer Payment
-
-If you find this project useful, you may make an optional development services payment.
-
-### Local / Direct Transfers (Pakistan)
-**IBAN:** `PK81MEZN0038010100554386`
+## Make a Volunteer Payment  
+If you find this resource useful, you may make an optional support and development services payment.  
+**IBAN**: 'PK81MEZN0038010100554386'  
+**SWIFT/BIC**: 'MEZNPKKA' or 'MEZNPKKAGRD'  
